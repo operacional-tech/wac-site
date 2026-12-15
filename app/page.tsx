@@ -1,6 +1,7 @@
 'use client';
 import React from 'react';
 import Image from 'next/image';
+import { CeuLuca, LucaAppMockup, LucaSemanaMockup, LucaLogo } from './luca-visual';
 
 // ═══════════════════════════════════════════════════════════════════════
 // WAC APOIO CONTÁBIL — Landing wacapoio.com.br
@@ -89,28 +90,29 @@ export default function Home() {
       <Navbar />
 
       {/* ═══ HERO ═══ */}
-      <section id="hero" className="relative overflow-hidden">
-        <div className="absolute -top-32 -right-32 w-[500px] h-[500px] rounded-full bg-blue-100 blur-3xl opacity-50 pointer-events-none" />
-        <div className="absolute -bottom-40 -left-32 w-[500px] h-[500px] rounded-full bg-indigo-100 blur-3xl opacity-50 pointer-events-none" />
-        <div className="relative max-w-6xl mx-auto px-6 pt-8 md:pt-12 pb-16 md:pb-20">
+      {/* Tela inicial no céu do LUCA (Leonardo, 15/12/2026): azul-marinho,
+          estrelas, constelações e estrelas cadentes — o mesmo fundo do sistema. */}
+      <section id="hero" className="relative overflow-hidden text-white border-b border-[#4f8ff7]/30">
+        <CeuLuca />
+        <div className="relative max-w-6xl mx-auto px-6 pt-10 md:pt-14 pb-16 md:pb-24">
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             {/* Coluna texto */}
             <div>
-              <span className="inline-flex items-baseline gap-2 text-[11px] uppercase tracking-widest font-bold text-slate-500 mb-4">
+              <span className="inline-flex items-baseline gap-2 text-[11px] uppercase tracking-widest font-bold text-[#9cc0ff] mb-4">
                 <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0 translate-y-[1px]" />
                 <span>Quarteirização para Contabilidade · Contábil, Fiscal e Departamento Pessoal</span>
               </span>
-              <h1 className="text-3xl md:text-5xl xl:text-6xl font-black leading-[1.05] tracking-tight text-slate-900 mb-4">
-                Quarteirização para Contabilidade. <span className="bg-gradient-to-r from-blue-600 via-indigo-600 to-blue-700 bg-clip-text text-transparent">Contábil, Fiscal e Departamento Pessoal.</span>
+              <h1 className="text-3xl md:text-5xl xl:text-6xl font-black leading-[1.05] tracking-tight text-white mb-4">
+                Quarteirização para Contabilidade. <span className="bg-gradient-to-r from-[#4f8ff7] via-[#9cc0ff] to-[#8a7cf0] bg-clip-text text-transparent">Contábil, Fiscal e Departamento Pessoal.</span>
               </h1>
-              <p className="text-base md:text-lg text-slate-600 mb-4 leading-relaxed">
-                A <strong>WAC</strong> assume as operações <strong>contábil, fiscal e de departamento pessoal</strong> como extensão
+              <p className="text-base md:text-lg text-blue-100/80 mb-4 leading-relaxed">
+                A <strong className="text-white">WAC</strong> assume as operações <strong className="text-white">contábil, fiscal e de departamento pessoal</strong> como extensão
                 do seu time — com metodologia própria e sistema integrado. Seu escritório entrega mais carteiras, com o mesmo
                 padrão de qualidade, sem inflar a estrutura interna.
               </p>
-              <p className="text-sm md:text-base text-slate-700 font-semibold mb-6 leading-relaxed">
-                Experiência em <span className="text-indigo-700">todos os regimes</span> — Simples Nacional, Lucro Presumido
-                e Lucro Real — e em cada frente: <span className="text-indigo-700">contábil, fiscal, folha / eSocial,
+              <p className="text-sm md:text-base text-white/90 font-semibold mb-6 leading-relaxed">
+                Experiência em <span className="text-[#9cc0ff]">todos os regimes</span> — Simples Nacional, Lucro Presumido
+                e Lucro Real — e em cada frente: <span className="text-[#9cc0ff]">contábil, fiscal, folha / eSocial,
                 societário</span> e obrigações acessórias.
               </p>
               <div className="flex flex-wrap gap-3 mb-6">
@@ -127,18 +129,18 @@ export default function Home() {
                   href="https://luca.wacapoio.com.br"
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 bg-indigo-600 hover:bg-indigo-700 text-white font-bold px-6 py-3 rounded-xl shadow-lg shadow-indigo-500/25 transition-transform hover:scale-105"
+                  className="inline-flex items-center gap-2 bg-[#4f8ff7] hover:bg-[#3b7ef0] text-white font-bold px-6 py-3 rounded-xl shadow-[0_8px_24px_-8px_rgba(79,143,247,0.95)] transition-transform hover:scale-105"
                 >
                   Conheça o LUCA →
                 </a>
                 <a
                   href="#pilares"
-                  className="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl transition-transform hover:scale-105"
+                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 ring-1 ring-white/25 text-white font-bold px-6 py-3 rounded-xl transition-transform hover:scale-105"
                 >
                   Como funciona →
                 </a>
               </div>
-              <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs md:text-sm text-slate-500">
+              <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs md:text-sm text-blue-100/70">
                 <span className="flex items-center gap-1.5"><IconCheck /> Sem contrato de fidelidade</span>
                 <span className="flex items-center gap-1.5"><IconCheck /> Onboarding personalizado</span>
                 <span className="flex items-center gap-1.5"><IconCheck /> Sistema LUCA incluído</span>
@@ -147,7 +149,7 @@ export default function Home() {
 
             {/* Coluna mockup LUCA — visual do sistema */}
             <div className="hidden lg:block">
-              <LucaMockup />
+              <LucaAppMockup />
             </div>
           </div>
         </div>
@@ -233,41 +235,69 @@ export default function Home() {
         </div>
       </section>
 
-      {/* ═══ LUCA — o diferencial da WAC ═══ */}
-      <section id="luca" className="py-20 bg-white">
-        <div className="max-w-6xl mx-auto px-6">
-          <div className="text-center mb-12 max-w-2xl mx-auto">
-            <span className="text-xs uppercase tracking-widest font-bold text-blue-600">Sistema próprio · incluído</span>
-            <h2 className="text-3xl md:text-4xl font-black mt-2 mb-3 text-slate-900">
-              LUCA — o sistema que faz a WAC funcionar.
-            </h2>
-            <p className="text-slate-600">
-              Nascido dentro da operação contábil, o LUCA é o mesmo painel que a equipe WAC usa todo dia.
-              Você acompanha cada empresa, cada mês, cada evolução — em tempo real.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4 mb-10">
-            {LUCA_FEATURES.map(f => (
-              <div key={f.titulo} className="bg-slate-50 border border-slate-200 rounded-xl p-5 hover:bg-white hover:border-blue-300 hover:shadow-md transition-all">
-                <h4 className="font-bold text-slate-900 mb-1.5">{f.titulo}</h4>
-                <p className="text-xs text-slate-600 leading-relaxed">{f.desc}</p>
+      {/* ═══ LUCA — o diferencial da WAC ═══
+          Céu do sistema + elementos da página do LUCA (luca.wacapoio.com.br):
+          "Um sistema só", os três pilares, o painel da semana e os recursos. */}
+      <section id="luca" className="relative overflow-hidden py-20 md:py-24 text-white">
+        <CeuLuca />
+        <div className="relative max-w-6xl mx-auto px-6">
+          <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
+            <div>
+              <LucaLogo className="w-[120px] mb-6" id="secao" />
+              <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-widest font-bold text-[#9cc0ff] mb-3">
+                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />Sistema de gestão contábil · incluído
+              </span>
+              <h2 className="text-3xl md:text-5xl font-black leading-[1.05] tracking-tight mb-4">
+                Todo o controle do seu escritório contábil.{' '}
+                <span className="bg-gradient-to-r from-[#4f8ff7] via-[#9cc0ff] to-[#8a7cf0] bg-clip-text text-transparent">Um sistema só.</span>
+              </h2>
+              <p className="text-blue-100/80 leading-relaxed mb-6">
+                O LUCA nasceu dentro da operação da WAC e é o mesmo painel que o nosso time usa todo dia.
+                Quem terceiriza com a WAC acompanha cada empresa, cada mês e cada entrega em tempo real.
+              </p>
+              <ul className="space-y-3 mb-8">
+                {[
+                  ['Controle total da equipe', 'atribuições fixas, cronograma e produtividade em tempo real'],
+                  ['Gestão de tarefas em andamento', 'por empresa, por colaborador, por prazo, nada perdido'],
+                  ['Contábil · Fiscal · Folha', 'mais Administrativo e Comercial do escritório, tudo num só sistema'],
+                ].map(([t, d]) => (
+                  <li key={t} className="flex gap-3 text-sm">
+                    <span className="mt-0.5 text-[#4f8ff7] font-black">→</span>
+                    <span className="text-blue-100/80"><strong className="text-white">{t}</strong> — {d}</span>
+                  </li>
+                ))}
+              </ul>
+              <div className="flex flex-wrap gap-3 mb-4">
+                <a href="https://luca.wacapoio.com.br" target="_blank" rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-[#4f8ff7] hover:bg-[#3b7ef0] text-white font-bold px-6 py-3 rounded-xl shadow-[0_8px_24px_-8px_rgba(79,143,247,0.95)] transition-transform hover:scale-105">
+                  Quero conhecer o LUCA
+                </a>
+                <a href="https://luca.wacapoio.com.br/login" target="_blank" rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 ring-1 ring-white/25 text-white font-bold px-6 py-3 rounded-xl transition-transform hover:scale-105">
+                  Acessar o LUCA →
+                </a>
               </div>
-            ))}
+              <div className="flex flex-wrap gap-x-5 gap-y-1.5 text-xs text-blue-100/70">
+                <span className="flex items-center gap-1.5"><IconCheck /> Incluído pra quem terceiriza</span>
+                <span className="flex items-center gap-1.5"><IconCheck /> Onboarding pela WAC</span>
+                <span className="flex items-center gap-1.5"><IconCheck /> Portal do Contador pro seu cliente</span>
+              </div>
+            </div>
+            <div className="hidden md:block">
+              <LucaSemanaMockup />
+            </div>
           </div>
 
-          <div className="text-center">
-            <a
-              href="https://luca.wacapoio.com.br"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 bg-slate-900 hover:bg-slate-800 text-white font-bold px-6 py-3 rounded-xl transition-transform hover:scale-105"
-            >
-              Conheça o LUCA em detalhes
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M17 8l4 4m0 0l-4 4m4-4H3" />
-              </svg>
-            </a>
+          <p className="text-center text-xs uppercase tracking-widest font-bold text-[#9cc0ff] mb-6">Tudo o que o LUCA entrega</p>
+          <div className="rounded-2xl ring-1 ring-[#4f8ff7]/60 bg-white/[0.04] p-3 md:p-4 shadow-[0_0_40px_-12px_rgba(79,143,247,0.7)]">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3">
+              {LUCA_FEATURES.map(f => (
+                <div key={f.titulo} className="rounded-xl bg-white/[0.06] ring-1 ring-white/10 p-5 hover:bg-white/[0.1] hover:ring-[#4f8ff7]/60 transition-all">
+                  <h4 className="font-bold text-white mb-1.5 flex items-center gap-2"><span className="w-1.5 h-1.5 rounded-full bg-[#4f8ff7] shadow-[0_0_8px_rgba(79,143,247,0.9)]" />{f.titulo}</h4>
+                  <p className="text-xs text-blue-100/70 leading-relaxed">{f.desc}</p>
+                </div>
+              ))}
+            </div>
           </div>
         </div>
       </section>
@@ -478,92 +508,6 @@ function TopBar() {
             <svg className="w-4 h-4" fill="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg>
           </a>
         </div>
-      </div>
-    </div>
-  );
-}
-
-// ─── Mockup visual do LUCA no hero ──────────────────────────────────
-// CSS puro simulando o painel do LUCA — dá sensação de "sistema real"
-// sem depender de imagem/asset pesado.
-function LucaMockup() {
-  const EMPRESAS = ['ALPHA', 'BRAVO', 'DELTA', 'ECHO', 'FOX'];
-  const MESES = ['J', 'F', 'M', 'A', 'M', 'J', 'J', 'A', 'S', 'O', 'N', 'D'];
-  const palette = ['bg-emerald-500', 'bg-emerald-500', 'bg-blue-500', 'bg-emerald-500', 'bg-amber-500', 'bg-slate-300'];
-  const cel = (r: number, c: number) => palette[(r * 3 + c * 5) % palette.length];
-  return (
-    <div className="relative">
-      {/* Halo colorido atrás */}
-      <div className="absolute -inset-6 bg-gradient-to-br from-indigo-300/40 via-blue-200/40 to-cyan-200/40 rounded-[2rem] blur-2xl" />
-      <div className="relative bg-white rounded-2xl shadow-2xl border border-slate-200 overflow-hidden">
-        {/* Barra estilo browser */}
-        <div className="h-7 flex items-center gap-1.5 px-3 border-b border-slate-100 bg-slate-50">
-          <div className="w-2 h-2 rounded-full bg-red-400" />
-          <div className="w-2 h-2 rounded-full bg-amber-400" />
-          <div className="w-2 h-2 rounded-full bg-emerald-400" />
-          <div className="ml-auto text-[9px] text-slate-400 font-bold tracking-widest uppercase">luca.wacapoio.com.br</div>
-        </div>
-        {/* Header navy */}
-        <div className="px-4 py-2.5 flex items-center justify-between" style={{ background: '#0c1a3a' }}>
-          <div className="flex items-center gap-2">
-            <span className="text-white text-[10px] font-black tracking-widest">LUCA</span>
-            <span className="text-slate-400 text-[9px]">·</span>
-            <span className="text-slate-300 text-[10px]">Painel do Escritório</span>
-          </div>
-          <div className="flex items-center gap-1">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-            <span className="text-emerald-300 text-[9px] font-bold uppercase">Ao vivo</span>
-          </div>
-        </div>
-        {/* KPIs */}
-        <div className="grid grid-cols-3 gap-2 p-3 bg-white">
-          <div className="bg-emerald-50 border border-emerald-200 rounded-lg px-2 py-1.5">
-            <p className="text-[7px] font-bold text-emerald-700 uppercase tracking-widest">Evoluções hoje</p>
-            <p className="text-base font-black text-slate-900">23</p>
-            <p className="text-[8px] text-emerald-600 font-semibold">▲ 4 vs ontem</p>
-          </div>
-          <div className="bg-indigo-50 border border-indigo-200 rounded-lg px-2 py-1.5">
-            <p className="text-[7px] font-bold text-indigo-700 uppercase tracking-widest">Tarefas abertas</p>
-            <p className="text-base font-black text-slate-900">47</p>
-            <p className="text-[8px] text-slate-500">12 hoje</p>
-          </div>
-          <div className="bg-rose-50 border border-rose-200 rounded-lg px-2 py-1.5">
-            <p className="text-[7px] font-bold text-rose-700 uppercase tracking-widest">Prazos semana</p>
-            <p className="text-base font-black text-slate-900">8</p>
-            <p className="text-[8px] text-rose-600 font-semibold">3 urgentes</p>
-          </div>
-        </div>
-        {/* Painel Anual mini */}
-        <div className="px-3 pb-3">
-          <p className="text-[8px] font-black text-slate-700 uppercase tracking-widest mb-1.5">
-            Painel Anual · Carteira ALPHA · 2026
-          </p>
-          <div className="grid gap-0.5" style={{ gridTemplateColumns: '38px repeat(12, 1fr)' }}>
-            <div />
-            {MESES.map((m, i) => (
-              <div key={i} className="text-[7px] text-slate-500 font-bold text-center uppercase">{m}</div>
-            ))}
-            {EMPRESAS.map((emp, r) => (
-              <React.Fragment key={emp}>
-                <div className="text-[8px] font-bold text-slate-700 flex items-center pr-1 truncate">{emp}</div>
-                {MESES.map((_, c) => <div key={c} className={`h-4 rounded ${cel(r, c)}`} />)}
-              </React.Fragment>
-            ))}
-          </div>
-          <div className="mt-2 pt-2 border-t border-slate-100 flex items-center justify-between text-[8px]">
-            <div className="flex items-center gap-2 text-slate-600">
-              <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-full bg-emerald-500" />Entregue</span>
-              <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-full bg-blue-500" />Solicitado</span>
-              <span className="flex items-center gap-0.5"><span className="w-1.5 h-1.5 rounded-full bg-amber-500" />Parcial</span>
-            </div>
-            <span className="text-emerald-700 font-bold">78% concluído</span>
-          </div>
-        </div>
-      </div>
-      {/* Selo flutuante "Sistema próprio da WAC" */}
-      <div className="absolute -bottom-3 -right-3 bg-white rounded-full shadow-lg border border-slate-200 px-3 py-1.5 flex items-center gap-1.5">
-        <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-        <span className="text-[10px] font-bold text-slate-700 uppercase tracking-widest">Sistema próprio · WAC</span>
       </div>
     </div>
   );
