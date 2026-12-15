@@ -389,15 +389,15 @@ function Navbar() {
   return (
     <header className="sticky top-0 z-40 relative h-[96px] md:h-[156px] bg-white border-b border-slate-200 shadow-[0_6px_24px_-12px_rgba(12,26,58,0.35)]">
       <a href="#hero" className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none" aria-label="WAC Quarteirização · Otimização Contábil — início">
-        {/* Logo oficial, sem alteração (Leonardo, 15/12/2026). */}
+        {/* Emblema da WAC (balão), sem alteração (Leonardo, 15/12/2026). */}
         <Image
-          src="/logo-wac-quarteirizacao.png"
-          alt="WAC Quarteirização · Otimização Contábil"
-          width={573}
-          height={600}
+          src="/logo-wac-emblema.png"
+          alt="WAC Apoio Contábil"
+          width={630}
+          height={562}
           priority
-          sizes="(max-width: 767px) 84px, 138px"
-          className="pointer-events-auto h-[84px] md:h-[138px] w-auto"
+          sizes="(max-width: 767px) 80px, 130px"
+          className="pointer-events-auto h-[70px] md:h-[112px] w-auto"
         />
       </a>
 
