@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     icon: [
       { url: '/favicon.ico', sizes: 'any' },
       { url: '/icon-192.png', type: 'image/png', sizes: '192x192' },
-      { url: '/logo-wac.png', type: 'image/png', sizes: '512x512' },
+      { url: '/icon-512.png', type: 'image/png', sizes: '512x512' },
     ],
     apple: [{ url: '/apple-touch-icon.png', sizes: '180x180' }],
     shortcut: '/favicon.ico',
@@ -56,7 +56,7 @@ export const metadata: Metadata = {
       'Quarteirização para contabilidade — Contábil, Fiscal e Departamento Pessoal como extensão do seu time, com o sistema LUCA.',
     images: [
       {
-        url: '/logo-wac.png',
+        url: '/og-wac.png',
         width: 1200,
         height: 630,
         alt: 'WAC Apoio Contábil',
@@ -68,7 +68,7 @@ export const metadata: Metadata = {
     title: 'WAC Apoio Contábil | Quarteirização para Contabilidade · Contábil, Fiscal e Departamento Pessoal',
     description:
       'Quarteirização para contabilidade — Contábil, Fiscal e Departamento Pessoal, com o sistema LUCA.',
-    images: ['/logo-wac.png'],
+    images: ['/og-wac.png'],
   },
   robots: {
     index: true,
@@ -89,8 +89,8 @@ const ORG_JSONLD = {
   name: 'WAC Apoio Contábil',
   legalName: 'WAC Apoio Contábil',
   url: SITE_URL,
-  logo: `${SITE_URL}/logo-wac.png`,
-  image: `${SITE_URL}/logo-wac.png`,
+  logo: `${SITE_URL}/icon-512.png`,
+  image: `${SITE_URL}/og-wac.png`,
   description:
     'Quarteirização para contabilidade — Contábil, Fiscal e Departamento Pessoal como extensão do seu time. Atendemos Simples Nacional, Lucro Presumido, Lucro Real, folha, eSocial e obrigações acessórias, com o sistema LUCA.',
   areaServed: 'BR',

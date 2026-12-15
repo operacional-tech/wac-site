@@ -98,10 +98,6 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-10 items-center">
             {/* Coluna texto */}
             <div>
-              <span className="inline-flex items-baseline gap-2 text-[11px] uppercase tracking-widest font-bold text-[#9cc0ff] mb-4">
-                <span className="w-2 h-2 rounded-full bg-emerald-500 animate-pulse flex-shrink-0 translate-y-[1px]" />
-                <span>Quarteirização para Contabilidade · Contábil, Fiscal e Departamento Pessoal</span>
-              </span>
               <h1 className="text-3xl md:text-5xl xl:text-6xl font-black leading-[1.05] tracking-tight text-white mb-4">
                 Quarteirização para Contabilidade. <span className="bg-gradient-to-r from-[#4f8ff7] via-[#9cc0ff] to-[#8a7cf0] bg-clip-text text-transparent">Contábil, Fiscal e Departamento Pessoal.</span>
               </h1>
