@@ -388,16 +388,26 @@ export default function Home() {
 function Navbar() {
   return (
     <header className="sticky top-0 z-40 relative h-[76px] md:h-[104px] bg-white border-b border-slate-200 shadow-[0_6px_24px_-12px_rgba(12,26,58,0.35)]">
-      <a href="#hero" className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none" aria-label="WAC — início">
-        <Image
-          src="/logo-wac-quarteirizacao.png"
-          alt="WAC Quarteirização · Otimização Contábil"
-          width={382}
-          height={400}
-          priority
-          sizes="(max-width: 767px) 62px, 86px"
-          className="pointer-events-auto h-[62px] md:h-[86px] w-auto"
-        />
+      <a href="#hero" className="absolute inset-0 flex items-center justify-start pl-4 md:pl-0 md:justify-center z-10 pointer-events-none" aria-label="WAC Quarteirização · Otimização Contábil — início">
+        {/* Logo em linha: balão WAC + "Quarteirização / Otimização contábil"
+            em texto real, pra ficar legível em qualquer tela. */}
+        <span className="pointer-events-auto flex items-center gap-2.5 md:gap-3.5">
+          <Image
+            src="/logo-wac-balao.png"
+            alt="WAC"
+            width={340}
+            height={300}
+            priority
+            sizes="(max-width: 767px) 52px, 78px"
+            className="h-[46px] md:h-[68px] w-auto"
+          />
+          <span className="flex flex-col items-center leading-none text-[#1f2d55]">
+            <span className="text-[13px] md:text-[19px] font-extrabold tracking-[0.2em] md:tracking-[0.24em] pl-[0.2em]">QUARTEIRIZAÇÃO</span>
+            <span className="mt-1 md:mt-1.5 flex items-center gap-1.5 text-[7.5px] md:text-[10px] font-bold tracking-[0.2em]">
+              <span className="h-px w-3 md:w-5 bg-[#1f2d55]" />OTIMIZAÇÃO CONTÁBIL<span className="h-px w-3 md:w-5 bg-[#1f2d55]" />
+            </span>
+          </span>
+        </span>
       </a>
 
       <div className="relative z-20 max-w-6xl mx-auto h-full px-3 md:px-8 flex items-center justify-between pointer-events-none">
