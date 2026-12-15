@@ -387,35 +387,26 @@ export default function Home() {
 // botão no azul-marinho da marca. O resto do site segue no céu do LUCA.
 function Navbar() {
   return (
-    <header className="sticky top-0 z-40 relative h-[76px] md:h-[104px] bg-white border-b border-slate-200 shadow-[0_6px_24px_-12px_rgba(12,26,58,0.35)]">
-      <a href="#hero" className="absolute inset-0 flex items-center justify-start pl-4 md:pl-0 md:justify-center z-10 pointer-events-none" aria-label="WAC Quarteirização · Otimização Contábil — início">
-        {/* Logo em linha: balão WAC + "Quarteirização / Otimização contábil"
-            em texto real, pra ficar legível em qualquer tela. */}
-        <span className="pointer-events-auto flex items-center gap-2.5 md:gap-3.5">
-          <Image
-            src="/logo-wac-balao.png"
-            alt="WAC"
-            width={340}
-            height={300}
-            priority
-            sizes="(max-width: 767px) 52px, 78px"
-            className="h-[46px] md:h-[68px] w-auto"
-          />
-          <span className="flex flex-col items-center leading-none text-[#1f2d55]">
-            <span className="text-[13px] md:text-[19px] font-extrabold tracking-[0.2em] md:tracking-[0.24em] pl-[0.2em]">QUARTEIRIZAÇÃO</span>
-            <span className="mt-1 md:mt-1.5 flex items-center gap-1.5 text-[7.5px] md:text-[10px] font-bold tracking-[0.2em]">
-              <span className="h-px w-3 md:w-5 bg-[#1f2d55]" />OTIMIZAÇÃO CONTÁBIL<span className="h-px w-3 md:w-5 bg-[#1f2d55]" />
-            </span>
-          </span>
-        </span>
+    <header className="sticky top-0 z-40 relative h-[96px] md:h-[156px] bg-white border-b border-slate-200 shadow-[0_6px_24px_-12px_rgba(12,26,58,0.35)]">
+      <a href="#hero" className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none" aria-label="WAC Quarteirização · Otimização Contábil — início">
+        {/* Logo oficial, sem alteração (Leonardo, 15/12/2026). */}
+        <Image
+          src="/logo-wac-quarteirizacao.png"
+          alt="WAC Quarteirização · Otimização Contábil"
+          width={573}
+          height={600}
+          priority
+          sizes="(max-width: 767px) 84px, 138px"
+          className="pointer-events-auto h-[84px] md:h-[138px] w-auto"
+        />
       </a>
 
       <div className="relative z-20 max-w-6xl mx-auto h-full px-3 md:px-8 flex items-center justify-between pointer-events-none">
-        <nav className="hidden md:flex items-center gap-6 pointer-events-auto">
-          <a href="#pilares" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Serviços</a>
-          <a href="https://luca.wacapoio.com.br" target="_blank" rel="noopener noreferrer" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">LUCA</a>
-          <a href="#como-funciona" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Como funciona</a>
-          <a href="#contato" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Contato</a>
+        <nav className="hidden md:flex items-center gap-8 pointer-events-auto">
+          <a href="#pilares" className="text-[#1f2d55] hover:text-[#4f8ff7] text-base font-bold transition-colors">Serviços</a>
+          <a href="https://luca.wacapoio.com.br" target="_blank" rel="noopener noreferrer" className="text-[#1f2d55] hover:text-[#4f8ff7] text-base font-bold transition-colors">LUCA</a>
+          <a href="#como-funciona" className="text-[#1f2d55] hover:text-[#4f8ff7] text-base font-bold transition-colors">Como funciona</a>
+          <a href="#contato" className="text-[#1f2d55] hover:text-[#4f8ff7] text-base font-bold transition-colors">Contato</a>
         </nav>
         <div className="hidden md:block" />
         <div className="ml-auto pointer-events-auto">
@@ -423,7 +414,7 @@ function Navbar() {
             href="https://luca.wacapoio.com.br/login"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-[#1f2d55] text-white hover:bg-[#0c1a3a] font-bold rounded-lg shadow-md transition-transform hover:scale-105 inline-flex items-center gap-1.5 md:gap-2 px-2.5 md:px-5 py-1.5 md:py-2.5 text-xs md:text-sm"
+            className="bg-[#1f2d55] text-white hover:bg-[#0c1a3a] font-bold rounded-lg shadow-md transition-transform hover:scale-105 inline-flex items-center gap-1.5 md:gap-2 px-3 md:px-6 py-2 md:py-3 text-xs md:text-base"
           >
             <span className="hidden sm:inline">Acessar </span>LUCA
             <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
