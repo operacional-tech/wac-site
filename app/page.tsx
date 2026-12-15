@@ -303,7 +303,7 @@ export default function Home() {
       </section>
 
       {/* ═══ COMO FUNCIONA ═══ */}
-      <section className="py-20 bg-slate-50 border-y border-slate-100">
+      <section id="como-funciona" className="py-20 bg-slate-50 border-y border-slate-100">
         <div className="max-w-6xl mx-auto px-6">
           <div className="text-center mb-14 max-w-2xl mx-auto">
             <span className="text-xs uppercase tracking-widest font-bold text-indigo-600">Passo a passo</span>
@@ -385,68 +385,38 @@ export default function Home() {
   );
 }
 
-// ─── Navbar navy com estrelas (mesma pegada do LUCA) ─────────────────
+// ─── Navbar BRANCA com a logo oficial (Leonardo, 15/12/2026) ──────────
+// Logo "WAC · Quarteirização · Otimização contábil" centralizada; links e
+// botão no azul-marinho da marca. O resto do site segue no céu do LUCA.
 function Navbar() {
-  const STARS: [number, number][] = [
-    [2, 30], [5, 70], [8, 45], [11, 20], [14, 80], [17, 55], [20, 15], [22, 85],
-    [26, 40], [29, 65], [32, 25], [35, 90], [38, 50], [41, 10], [44, 75], [47, 35],
-    [50, 60], [53, 20], [56, 85], [59, 45], [62, 70], [65, 15], [67, 55], [70, 80],
-    [73, 30], [75, 65], [78, 40], [81, 85], [83, 20], [86, 60], [88, 35], [90, 75],
-    [92, 50], [94, 15], [96, 70], [98, 40],
-  ];
-  const LINES: [number, number, number, number][] = [
-    [2, 30, 5, 70], [5, 70, 8, 45], [8, 45, 14, 80], [26, 40, 32, 25],
-    [32, 25, 38, 50], [53, 20, 59, 45], [62, 70, 67, 55], [73, 30, 78, 40],
-    [83, 20, 88, 35], [90, 75, 96, 70],
-  ];
   return (
-    <header className="sticky top-0 z-40 shadow-lg relative overflow-hidden h-[72px] md:h-[100px]" style={{ background: '#0c1a3a' }}>
-      <svg className="absolute inset-0 w-full h-full pointer-events-none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        {STARS.map(([x, y], i) => (
-          <circle key={`s${i}`} cx={`${x}%`} cy={`${y}%`} r={0.8 + (i % 3) * 0.5} fill="white" opacity={0.12 + (i % 5) * 0.06} />
-        ))}
-        {LINES.map(([x1, y1, x2, y2], i) => (
-          <line key={`l${i}`} x1={`${x1}%`} y1={`${y1}%`} x2={`${x2}%`} y2={`${y2}%`} stroke="white" strokeWidth="0.5" opacity="0.06" />
-        ))}
-      </svg>
-
-      {/* Logo original centralizado com mask radial (fusão com o navy).
-          Mobile usa width menor pra não brigar com o CTA à direita. */}
-      <a href="#hero" className="absolute inset-0 flex items-center justify-center z-10" aria-label="WAC — início">
+    <header className="sticky top-0 z-40 relative h-[76px] md:h-[104px] bg-white border-b border-slate-200 shadow-[0_6px_24px_-12px_rgba(12,26,58,0.35)]">
+      <a href="#hero" className="absolute inset-0 flex items-center justify-center z-10 pointer-events-none" aria-label="WAC — início">
         <Image
-          src="/logo-wac.jpg"
-          alt="WAC Apoio Contábil"
-          width={160}
-          height={160}
+          src="/logo-wac-quarteirizacao.png"
+          alt="WAC Quarteirização · Otimização Contábil"
+          width={382}
+          height={400}
           priority
-          sizes="(max-width: 767px) 110px, 160px"
-          className="w-[110px] h-[110px] md:w-[160px] md:h-[160px]"
-          style={{
-            mask: 'radial-gradient(circle at center, black 20%, transparent 65%)',
-            WebkitMask: 'radial-gradient(circle at center, black 20%, transparent 65%)',
-          }}
+          sizes="(max-width: 767px) 62px, 86px"
+          className="pointer-events-auto h-[62px] md:h-[86px] w-auto"
         />
       </a>
 
       <div className="relative z-20 max-w-6xl mx-auto h-full px-3 md:px-8 flex items-center justify-between pointer-events-none">
-        {/* Links esquerda */}
         <nav className="hidden md:flex items-center gap-6 pointer-events-auto">
-          <a href="#pilares" className="text-slate-300 hover:text-white text-sm font-semibold transition-colors">Serviços</a>
-          <a href="https://luca.wacapoio.com.br" target="_blank" rel="noopener noreferrer" className="text-slate-300 hover:text-white text-sm font-semibold transition-colors">LUCA</a>
-          <a href="#como-funciona" className="text-slate-300 hover:text-white text-sm font-semibold transition-colors">Como funciona</a>
-          <a href="#contato" className="text-slate-300 hover:text-white text-sm font-semibold transition-colors">Contato</a>
+          <a href="#pilares" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Serviços</a>
+          <a href="#luca" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">LUCA</a>
+          <a href="#como-funciona" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Como funciona</a>
+          <a href="#contato" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Contato</a>
         </nav>
-
-        {/* Placeholder pro centro (não empurra o logo) */}
         <div className="hidden md:block" />
-
-        {/* CTA direita — compacto no mobile pra não encostar na logo */}
         <div className="ml-auto pointer-events-auto">
           <a
             href="https://luca.wacapoio.com.br/login"
             target="_blank"
             rel="noopener noreferrer"
-            className="bg-white text-slate-900 hover:bg-slate-100 font-bold rounded-lg shadow-md transition-transform hover:scale-105 inline-flex items-center gap-1.5 md:gap-2 px-2.5 md:px-5 py-1.5 md:py-2.5 text-xs md:text-sm"
+            className="bg-[#1f2d55] text-white hover:bg-[#0c1a3a] font-bold rounded-lg shadow-md transition-transform hover:scale-105 inline-flex items-center gap-1.5 md:gap-2 px-2.5 md:px-5 py-1.5 md:py-2.5 text-xs md:text-sm"
           >
             <span className="hidden sm:inline">Acessar </span>LUCA
             <svg className="w-3.5 h-3.5 md:w-4 md:h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true">
