@@ -406,7 +406,7 @@ function Navbar() {
       <div className="relative z-20 max-w-6xl mx-auto h-full px-3 md:px-8 flex items-center justify-between pointer-events-none">
         <nav className="hidden md:flex items-center gap-6 pointer-events-auto">
           <a href="#pilares" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Serviços</a>
-          <a href="#luca" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">LUCA</a>
+          <a href="https://luca.wacapoio.com.br" target="_blank" rel="noopener noreferrer" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">LUCA</a>
           <a href="#como-funciona" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Como funciona</a>
           <a href="#contato" className="text-[#1f2d55] hover:text-[#4f8ff7] text-sm font-bold transition-colors">Contato</a>
         </nav>
