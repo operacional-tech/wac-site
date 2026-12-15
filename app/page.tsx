@@ -244,9 +244,6 @@ export default function Home() {
           <div className="grid lg:grid-cols-2 gap-12 items-center mb-16">
             <div>
               <LucaLogo className="w-[120px] mb-6" id="secao" />
-              <span className="inline-flex items-center gap-2 text-[11px] uppercase tracking-widest font-bold text-[#9cc0ff] mb-3">
-                <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />Sistema de gestão contábil · incluído
-              </span>
               <h2 className="text-3xl md:text-5xl font-black leading-[1.05] tracking-tight mb-4">
                 Todo o controle do seu escritório contábil.{' '}
                 <span className="bg-gradient-to-r from-[#4f8ff7] via-[#9cc0ff] to-[#8a7cf0] bg-clip-text text-transparent">Um sistema só.</span>
